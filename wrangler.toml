@@ -1,10 +1,6 @@
 name = "doremy-float-phone"
-main = ".open-next/worker.js"
 compatibility_date = "2024-12-01"
 compatibility_flags = ["nodejs_compat"]
 
 [vars]
 NEXT_PUBLIC_SELF_HOSTED_MODE = "true"
-
-# 密钥在 Cloudflare 后台已经加过的话，这里不需要再写值
-# 只需要确保名字一致即可
